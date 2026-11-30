@@ -972,6 +972,76 @@ events:
 
       https://www.facebook.com/Teneramonda/posts/pfbid02dTJCnFSH5ZzNr1j1nGJSmugVBCaSUGjMBjb3Xh2BgiFt6fQRDxtWLvpD8oBjPXvCl
     date: 03/11/2026
+  - title: Competitieoverzicht afgelopen weken
+    date: 30/11/2026
+    content: >-
+      🏓 **Competitie-overzicht: enkele weken in één verslag!** 🏓
+
+
+      Door de drukte van de voorbije weken zijn onze competitieverslagen er onbedoeld wat bij ingeschoten. Intussen zijn er echter heel wat mooie wedstrijden gespeeld, spannende momenten beleefd en knappe prestaties neergezet. Tijd dus voor een overzicht van de afgelopen speelweken!
+
+
+      **🔵 Volwassenen A**
+
+
+      Onze A-ploeg kreeg enkele stevige tegenstanders voorgeschoteld. Tegen Stekene werd een verdienstelijk 5-5-gelijkspel behaald, waarna een nipte 6-4-nederlaag volgde op bezoek bij Dynamica Waasmunster. Tegen het sterke Nova Buggenhout zat er helaas weinig in en werd met 9-1 verloren.
+
+
+      👏 Tegen Stekene zorgde Tom Coppens voor dé prestatie van de speeldag. Met een perfecte 3 op 3 versloeg hij zelfs een D2-speler die maar liefst zes klassementen hoger stond. Samen met Dylan won hij bovendien ook het dubbelspel. Dylan bevestigde tegen Dynamica zijn goede vorm met opnieuw een overwinning tegen een E2-speler, terwijl Rune tegen Nova ondanks een voetblessure toch nog een partij wist binnen te halen.
+
+
+      **🔵 Volwassenen B**
+
+
+      De B-ploeg blijft indruk maken en zette een schitterende reeks neer met drie overwinningen op rij. In Beveren werd Wapper met 6-4 verslagen, gevolgd door een overtuigende 10-0-overwinning tegen Nova Buggenhout. Die score lijkt een wandeling in het park, maar vier wedstrijden werden pas in een vijfde set beslist. Ook in Aaigem bleef de ploeg sterk presteren met een mooie 7-3-overwinning.
+
+
+      👏 De wedstrijd in Aaigem sprong daarbij het meest in het oog. Tim, Forkwa en Dirk versloegen drie E6-spelers, allemaal hoger geklasseerd. Voor Dirk leverde dat zelfs zijn allereerste overwinning tegen een E6 op. Tim nam bovendien sportieve revanche nadat hij enkele weken eerder met de C-ploeg nog verloren had tegen dezelfde tegenstander.
+
+
+      Met drie opeenvolgende overwinningen nestelt de ploeg zich op een knappe derde plaats in het klassement! 💪
+
+
+      **🔵 Volwassenen C**
+
+
+      De C-ploeg kende een periode met ups en downs. Tegen leider Temse bleek de tegenstand een maatje te groot en volgde een 10-0-nederlaag. De ploeg herpakte zich echter uitstekend tegen Erembodegem, waar een verrassend en verdiend 5-5-gelijkspel uit de brand werd gesleept. Tegen Beveren werd uiteindelijk met 8-2 verloren, mede doordat de ploeg al met een 0-3-achterstand moest starten na het forfait van Maxim wegens ziekte.
+
+
+      👏 Het gelijkspel tegen Erembodegem mag gerust een stunt van formaat genoemd worden. Tegen de nummer vier uit het klassement bleef Maxim ongeslagen met drie gewonnen enkelwedstrijden. Samen met Gino won hij ook nog het dubbelspel. Gino trok zijn goede vorm bovendien door tegen Beveren met twee mooie overwinningen.
+
+
+      **🟢 Jeugd A**
+
+
+      Onze Jeugd A-ploeg bleef de voorbije weken hard strijden en liet opnieuw mooie dingen zien. Tegen leider Stekene bleek de tegenstand te sterk, al wist Edward toch de nul van het scorebord te vegen. Daarna volgde een spannende 5-4-overwinning tegen Hamme. Omdat beide ploegen een forfait moesten incasseren, werd het een duel van twee tegen twee. Arno en Ilias wonnen elk twee enkelwedstrijden en trokken samen ook het dubbelspel met 3-1 naar zich toe.
+
+
+      Tegen Zele verloor de ploeg uiteindelijk met 7-3, maar de uitslag doet het geleverde weerwerk weinig eer aan.
+
+
+      👏 Ilias bewees opnieuw hoeveel vechtlust hij bezit. Hij won twee wedstrijden, waaronder een ware thriller die pas met 22-20 beslist werd. Ook zijn verliespartij ging tot het uiterste en werd maar nipt verloren.
+
+
+      **🟢 Jeugd B**
+
+
+      De Jeugd B-ploeg kreeg het niet cadeau met wedstrijden tegen enkele sterke tegenstanders. Tegen leider Nova Buggenhout werd verloren, al waren er verschillende spannende vijfsetters waarin onze spelers zich knap verweerden. Ook tegen Kruibeke werd opnieuw vooruitgang geboekt, ondanks een nipte 4-6-nederlaag.
+
+
+      👏 Xander zette zijn sterke vorm verder met twee overwinningen tegen Kruibeke. Daarnaast zien we week na week mooie vooruitgang bij Mattia en Alexander. Het verschil met de heenwedstrijd tegen dezelfde tegenstander was duidelijk merkbaar, wat bewijst dat hun inzet op training zijn vruchten begint af te werpen.
+
+
+      De wedstrijd tegen Stekene kon jammer genoeg niet doorgaan wegens een tekort aan beschikbare spelers door de naderende examenperiode. Uiteraard wensen we al onze jeugdspelers veel succes met hun studies! 📚💪
+
+
+      🏓 Proficiat aan al onze spelers voor hun inzet, strijdlust en sportiviteit tijdens de voorbije weken. Op naar de volgende speeldagen! 🔵⚪💙
+
+
+      \#tafeltennis #competitie #trotsoponzeclub #jeugdwerking #sportiviteit 🏓😊
+
+
+      https://l.facebook.com/l.php?u=https%3A%2F%2Fttonline.sporta.be%2Fwelkom&h=AUCiQgds8-dw3WcpgtfF6eoTkrwyfKPpGhYCzTiY2TL7PrpnC9rKR_6uh-mCQY9qB6era2ecDP6_UvVEhfTDt6x8aayvJ1bASUkFbEynIu8sKbkVdvtzQ3NeB8QCzbXpSss45szz_DFr0CM&s=1
 description: Welkom bij Tafeltennisclub Teneramonda gelegen te Hoofdstraat 9,
   9200 Appels (dit is de nieuwe locatie) Dendermonde. Op deze site vindt u
   informatie over onze club TTC Teneramonda. Kom gerust langs!
